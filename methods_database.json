@@ -1,0 +1,81 @@
+{
+  "methods": [
+    {
+      "id": "self_affirmation",
+      "name": "Self-Affirmation Writing",
+      "summary": "Write one kind, true sentence about yourself.",
+      "use_when": "low_mood_or_self_doubt",
+      "steps": "Write: I am trying, and that matters."
+    },
+    {
+      "id": "paced_breathing",
+      "name": "Paced Breathing",
+      "summary": "Longer exhales calm the nervous system.",
+      "use_when": "high_stress",
+      "steps": "Inhale 4 seconds, exhale 6 seconds for 6 rounds."
+    },
+    {
+      "id": "body_relax",
+      "name": "Progressive Muscle Relaxation",
+      "summary": "Release physical tension to soften emotional tension.",
+      "use_when": "high_stress_or_low_energy",
+      "steps": "Relax jaw, shoulders, hands for 60-90 seconds each."
+    },
+    {
+      "id": "grounding_5_4_3_2_1",
+      "name": "5-4-3-2-1 Grounding",
+      "summary": "Ground attention in the present moment.",
+      "use_when": "overwhelm_or_racing_thoughts",
+      "steps": "Name 5 things you see, 4 feel, 3 hear, 2 smell, 1 taste."
+    },
+    {
+      "id": "micro_step",
+      "name": "Micro-Step Activation",
+      "summary": "Start with a very small action to reduce friction.",
+      "use_when": "low_energy_or_avoidance",
+      "steps": "Choose one 10-minute task and begin immediately."
+    },
+    {
+      "id": "self_compassion_break",
+      "name": "Self-Compassion Break",
+      "summary": "Speak to yourself as you would to a close friend.",
+      "use_when": "emotional_pain",
+      "steps": "Say: This is hard, I am human, and I can be kind to myself."
+    },
+    {
+      "id": "focus_sprint",
+      "name": "Gentle Focus Sprint",
+      "summary": "Work in short focused windows with recovery.",
+      "use_when": "low_focus",
+      "steps": "15 minutes focused work, 5 minutes reset."
+    },
+    {
+      "id": "gratitude_note",
+      "name": "Gratitude + Progress Note",
+      "summary": "Anchor the mind in safety and progress cues.",
+      "use_when": "end_of_checkin",
+      "steps": "Write one thing you are grateful for and one thing you completed."
+    },
+    {
+      "id": "memory_externalization",
+      "name": "Memory Externalization",
+      "summary": "Use external systems instead of mental load.",
+      "use_when": "memory_difficulty",
+      "steps": "Write tasks immediately into one trusted list and set reminder alarms."
+    },
+    {
+      "id": "adhd_external_structure",
+      "name": "External Structure for Attention",
+      "summary": "Reduce friction with short, visible structure.",
+      "use_when": "adhd_like_attention_difficulty",
+      "steps": "Use a visible 15-minute timer, one-task-only tab, and a 5-minute reset break."
+    },
+    {
+      "id": "trauma_safe_grounding",
+      "name": "Safe Grounding Sequence",
+      "summary": "Re-orient to present safety before tasks.",
+      "use_when": "trauma_history_or_triggered_state",
+      "steps": "Look around and name three safe things in the room, then breathe slowly for one minute."
+    }
+  ]
+}

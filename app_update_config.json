@@ -1,0 +1,7 @@
+{
+  "provider": "github-branch-zip",
+  "repo_owner": "YavuzCan35",
+  "repo_name": "remiYnder-clean",
+  "branch": "main",
+  "auto_update_on_launch": true
+}

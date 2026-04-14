@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Legacy local storage location (kept for backward compatibility)
+data/
+
+# Optional local virtual environments
+.venv/
+venv/
+.conda-env/
+setup_report.json
+install_to_c_drive.log
+setup_project_env.log
+self_update.log
+update_state.json
